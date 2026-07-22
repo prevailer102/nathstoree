@@ -1,0 +1,201 @@
+body {
+  margin: 0;
+  padding: 0;
+  margin-top: 40px;
+}
+.generalHeader {
+  background-color: blue;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 10px;
+  white-space: nowrap;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+.rightSide {
+  color: white;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+
+
+.searchButton {
+  padding: 5px;
+  max-width: 40%;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background: white;
+  transition: 0.3s;
+}
+
+.hamburger.active span:nth-child(1) {
+  transform: rotate(50deg) translate(5px, 5px);
+}
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+.hamburger.active span:nth-child(3) {
+  transform: rotate(-50deg) translate(5px, -5px);
+}
+
+.secondSide {
+  display: flex;
+  gap: 100%;
+  align-items: center;
+}
+
+.secondSide a {
+  color: white;
+  text-decoration: none;
+}
+
+.imgDiv {
+  display: flex;
+  height: 30px;
+  position: relative;
+  cursor: pointer;
+
+}
+
+.cartCount {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  margin-right: 8px;
+  background-color: rgb(0, 0, 0, 0.7);
+
+  color: orange;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 12px;
+  padding-left: 4px;
+  padding-right: 4px;
+  padding-bottom: 2px;
+  
+}
+
+.mainBody {
+  padding-top: 50px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+.allProducts {
+  padding-left: 2%;
+  padding-top: 30px;
+  margin-left: 9%;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+  padding-bottom: 50px;
+  width: 70%;
+  /* display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center; */
+  
+}
+.product img {
+  width: 50%;
+}
+
+.productDetails img {
+  width: 50%;
+}
+
+.mainBody button {
+  background-color: blue;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.lastcontainer {
+  background-color: blue;
+  margin-top: 80px;
+  width: 100%;
+}
+
+.lastcontainer h1 {
+  text-align: center;
+  padding-top: 10px;
+  color: white;
+}
+
+.lastsubcontainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 80%;
+  margin-left: 10%;
+}
+
+.lastsubcontainer hr {
+  width: 30%;
+}
+
+.iconscontainer {
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+.eachicons {
+  width: 50px;
+  height: 50px;
+  line-height: 46px;
+  text-align: center;
+  font-size: 16px;
+  background-color: rgba(255, 255, 255, 0.2);
+  border: 3px solid rgba(255, 255, 255, 0.2);
+  border-radius: 25px;
+  margin: 8px;
+  
+}
+.mail {
+  color: white;
+  padding-bottom: 10px;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .hamburger {
+    display: flex;
+  }
+  .secondSide {
+    position: absolute;
+    top: 49px;
+    left: 0;
+    width: 100%;
+    background: rgb(42, 42, 231) ;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding: 20px 0;
+    display: none;
+  }
+
+  .secondSide.active {
+    display: flex;
+  }
+  .mainBody {
+    grid-template-columns: 1fr;
+  }
+
+}
